@@ -1359,15 +1359,15 @@ function renderSummary(){
   var outsR=function(r){return Math.max(0,r.existing-r.done-r.onprog);};
   $("#sumCards").innerHTML=
     '<div class="card accent"><div class="lbl">Total Branch</div><div class="num">'+k.branch+'</div><div class="sub">Existing seluruh regional</div></div>'+
-    '<div class="card accent"><div class="lbl">Done Live</div><div class="num" style="color:var(--green)">'+k.done+'</div><div class="sub">PLTS sudah online</div></div>'+
-    '<div class="card accent"><div class="lbl">On Progress</div><div class="num" style="color:var(--amber)">'+k.onprog+'</div><div class="sub">instalasi berjalan</div></div>'+
-    '<div class="card accent"><div class="lbl">Outstanding</div><div class="num" style="color:var(--brand)">'+outs+'</div><div class="sub">belum dikerjakan</div></div>'+
+    '<div class="card accent"><div class="lbl">Done Live</div><div class="num" style="color:var(--green)">'+k.done+'</div><div class="sub">PLTS Done Install</div></div>'+
+    '<div class="card accent"><div class="lbl">On Progress</div><div class="num" style="color:var(--amber)">'+k.onprog+'</div><div class="sub">Ongoing</div></div>'+
+    '<div class="card accent"><div class="lbl">Outstanding</div><div class="num" style="color:var(--brand)">'+outs+'</div><div class="sub">Outstanding</div></div>'+
     '<div class="card accent"><div class="lbl">Percentage Live</div><div class="num">'+k.pct+'%</div><div class="sub">done / total branch</div></div>';
   $("#sumStats").innerHTML=
     '<div><span class="k">Total Branch</span> : <b>'+k.branch+'</b></div>'+
-    '<div><span class="k">Total Live PLTS</span> : <b>'+k.done+'</b></div>'+
+    '<div><span class="k">Total PLTS Done</span> : <b>'+k.done+'</b></div>'+
     '<div><span class="k">Total On Progress</span> : <b>'+k.onprog+'</b></div>'+
-    '<div><span class="k">Total Percentage live</span> : <b>'+k.pct+'%</b></div>';
+    '<div><span class="k">Total Percentage Installed</span> : <b>'+k.pct+'%</b></div>';
   if(window.Chart){
     var pieData=[k.done,k.onprog,outs];
     if(!chartSumPie){
